@@ -2,5 +2,5 @@ url: https://github.com/chenxi-xi/dsh-composer-progress
 name: chenxi-xi/dsh-composer-progress
 category: ui
 description:
-  en: Shows background task progress as a bar under the composer, fed by simple HTTP reports.
-  zh: 在输入框下方用进度条显示后台任务进度，靠 HTTP 上报驱动。
+  en: "Shows background task progress as a bar under the composer, fed by simple HTTP reports; its HTTP routes check Origin/Sec-Fetch-Site and reject cross-site callers with 403, but they do not use DSH connection authentication, so same-origin page scripts can still call them."
+  zh: "在输入框下方用进度条显示后台任务进度，靠 HTTP 上报驱动；HTTP 路由会检查 Origin/Sec-Fetch-Site，跨站请求返回 403，但没有接入 DSH 的 connection 认证层，同源页面的脚本仍可直接调用。"
